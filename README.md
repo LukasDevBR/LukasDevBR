@@ -1,6 +1,12 @@
 # Olá, eu sou o Lukas 👋
 
-Desenvolvedor web iniciante, focado em front-end. Gosto de criar sites rápidos, bonitos e fáceis de usar, principalmente para pequenos negócios.
+Estudante de Engenharia de Computação e desenvolvedor web iniciante, focado em front-end. Gosto de criar sites rápidos, bonitos e fáceis de usar, principalmente para pequenos negócios.
+
+## 👨‍💻 Sobre mim
+
+- 🎓 Cursando **Engenharia de Computação** na **UEMA**
+- 🛰️ Técnico no laboratório de **Sensoriamento Remoto e Geoprocessamento** do **CECEM**
+- 🔧 Membro da **Technos**, empresa júnior onde fazemos manutenção e conserto de computadores, entre outros serviços
 
 ## 🛠️ Tecnologias
 
@@ -13,7 +19,9 @@ Desenvolvedor web iniciante, focado em front-end. Gosto de criar sites rápidos,
 ## 🚀 Projetos
 
 **[Site do Josivaldo – Pedreiro](https://lukasdevbr.github.io/site-pedreiro/)**
+
 Site de apresentação para um pedreiro de São Luís (MA): serviços, galeria de obras, vídeos e contato direto pelo WhatsApp. Feito com HTML, CSS e JavaScript, com animações em GSAP e layout responsivo.
+
 [Ver site](https://lukasdevbr.github.io/site-pedreiro/) · [Ver código](https://github.com/LukasDevBR/site-pedreiro)
 
 ## 📈 Aprendendo agora
