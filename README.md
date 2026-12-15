@@ -72,6 +72,7 @@
 | ---- | --------- |
 | _[Randolinha ⚡](https://github.com/LukasDevBR/randolinha)_ | Bot brasileiro de Discord: boas-vindas, formulário de entrada, tickets, moderação, anti-raid e ranking da equipe. |
 | _[Site do Josivaldo – Pedreiro](https://lukasdevbr.github.io/site-pedreiro/)_ | Site de um pedreiro de São Luís (MA): serviços, galeria de obras, vídeos e contato pelo WhatsApp. Feito com HTML, CSS, JS e GSAP. |
+| _[Calculadora de notas da UEMA](https://lukasdevbr.github.io/calculadora-de-notas-UEMA-/)_ | Mostra quanto falta tirar para passar, por média ou na avaliação final. Funciona no celular. Feita com HTML, CSS e JS ([código](https://github.com/LukasDevBR/calculadora-de-notas-UEMA-)). |
 
 <h4 align="center">Todos são open source!</h4>
 
