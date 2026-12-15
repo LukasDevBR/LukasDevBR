@@ -1,27 +1,25 @@
-<h1 align="center">Olá, visitante! Eu sou o Lukas 👋</h1>
+<h1 align="center">Oi, eu sou o Lukas</h1>
 <p align="center">
-<a href="https://lukasdevbr.github.io/site-pedreiro/" target="_blank">
-   <img src="https://img.shields.io/badge/-MEU%20TRABALHO-black?logo=googlechrome&logoColor=white&style=for-the-badge">
+<a href="https://github.com/LukasDevBR?tab=repositories">
+   <img alt="Meus projetos" src="https://img.shields.io/badge/-MEUS%20PROJETOS-black?logo=github&logoColor=white&style=for-the-badge">
 </a>
 <br>
 <img src="https://komarev.com/ghpvc/?username=LukasDevBR&label=Visitas&color=198754&style=flat">
 </p>
-<h3 align="center">Estudante de Engenharia de Computação e dev web apaixonado por criar coisas</h3>
+<h3 align="center">Estudo Engenharia de Computação na UEMA e faço sites e bots</h3>
 
 <h2 align="center"><u>Sobre mim</u></h2>
 <p align="center">
 
- - 🎓 Cursando **Engenharia de Computação** na **UEMA**.
+ - Sou técnico no laboratório de **Sensoriamento Remoto e Geoprocessamento** do **CECEM**.
 
- - 🛰️ Técnico no laboratório de **Sensoriamento Remoto e Geoprocessamento** do **CECEM**.
+ - Participo da **Technos**, empresa júnior que faz manutenção e conserto de computadores.
 
- - 🔧 Membro da **Technos**, empresa júnior onde fazemos manutenção e conserto de computadores, entre outros serviços.
+ - Faço sites com HTML, CSS e JavaScript, principalmente para pequenos negócios.
 
- - 💻 Gosto de criar sites rápidos, bonitos e fáceis de usar, principalmente para pequenos negócios.
+ - Criei o Randolinha, um bot de Discord em Node.js.
 
- - 🤖 Também crio bots de Discord em JavaScript com Node.js.
-
- - 📈 Aprendendo agora: acessibilidade, SEO e JavaScript moderno.
+ - Estou estudando acessibilidade, SEO e JavaScript moderno.
 
 </p>
 
@@ -70,11 +68,11 @@
 
 | Nome | Descrição |
 | ---- | --------- |
-| _[Randolinha ⚡](https://github.com/LukasDevBR/randolinha)_ | Bot brasileiro de Discord: boas-vindas, formulário de entrada, tickets, moderação, anti-raid e ranking da equipe. |
-| _[Site do Josivaldo – Pedreiro](https://lukasdevbr.github.io/site-pedreiro/)_ | Site de um pedreiro de São Luís (MA): serviços, galeria de obras, vídeos e contato pelo WhatsApp. Feito com HTML, CSS, JS e GSAP. |
+| _[Randolinha](https://github.com/LukasDevBR/randolinha)_ | Bot de Discord em português: formulário de entrada, tickets, moderação, anti-raid e níveis por XP. Feito com Node.js e discord.js. |
+| _[Site do Josivaldo, pedreiro](https://lukasdevbr.github.io/site-pedreiro/)_ | Site de um pedreiro de São Luís (MA): serviços, galeria de obras, vídeos e contato pelo WhatsApp. Feito com HTML, CSS, JS e GSAP. |
 | _[Calculadora de notas da UEMA](https://lukasdevbr.github.io/calculadora-de-notas-UEMA-/)_ | Mostra quanto falta tirar para passar, por média ou na avaliação final. Funciona no celular. Feita com HTML, CSS e JS ([código](https://github.com/LukasDevBR/calculadora-de-notas-UEMA-)). |
 
-<h4 align="center">Todos são open source!</h4>
+<h4 align="center">O código dos três está aberto no GitHub.</h4>
 
 <h2 align="center"><u>Minhas Estatísticas</u></h2>
 <p align="center">
