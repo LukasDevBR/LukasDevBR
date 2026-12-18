@@ -17,7 +17,7 @@
 
  - Faço sites com HTML, CSS e JavaScript, principalmente para pequenos negócios.
 
- - Criei o Randolinha, um bot de Discord em Node.js.
+ - Criei o Synux, um bot de Discord em Node.js.
 
  - Estou estudando acessibilidade, SEO e JavaScript moderno.
 
@@ -68,7 +68,7 @@
 
 | Nome | Descrição |
 | ---- | --------- |
-| _[Randolinha](https://github.com/LukasDevBR/randolinha)_ | Bot de Discord em português: formulário de entrada, tickets, moderação, anti-raid e níveis por XP. Feito com Node.js e discord.js. |
+| _[Synux](https://github.com/LukasDevBR/synux)_ | Bot de Discord em português: formulário de entrada, tickets, moderação, anti-raid e níveis por XP. Feito com Node.js e discord.js. |
 | _[Site do Josivaldo, pedreiro](https://github.com/LukasDevBR/site-pedreiro)_ | Site de um pedreiro de São Luís (MA): serviços, galeria de obras, vídeos e contato pelo WhatsApp. Feito com HTML, CSS, JS e GSAP. |
 | _[Calculadora de notas da UEMA](https://lukasdevbr.github.io/calculadora-de-notas-UEMA-/)_ | Mostra quanto falta tirar para passar, por média ou na avaliação final. Funciona no celular. Feita com HTML, CSS e JS ([código](https://github.com/LukasDevBR/calculadora-de-notas-UEMA-)). |
 
